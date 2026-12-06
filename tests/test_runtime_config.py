@@ -42,6 +42,8 @@ class RuntimeConfigTests(unittest.TestCase):
             {"cap_add": ["SYS_ADMIN"]},
             {"cap_drop": []},
             {"security_opt": []},
+            {"security_opt": ["no-new-privileges:false"]},
+            {"security_opt": ["no-new-privileges:true", "no-new-privileges=false"]},
             {"healthcheck": {"test": ["NONE"]}},
             {"healthcheck": {"disable": True, "test": ["CMD", "true"]}},
         ]
