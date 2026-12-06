@@ -23,7 +23,9 @@ def check(config):
         errors.append("Browser must not add Linux capabilities")
     if "ALL" not in browser.get("cap_drop", []):
         errors.append("Browser must drop all capabilities")
-    if not any(str(x).split(":", 1)[0] == "no-new-privileges"
+    if any(str(x) in ("no-new-privileges:false", "no-new-privileges=false")
+           for x in browser.get("security_opt", [])) or not any(str(x) in ("no-new-privileges", "no-new-privileges:true",
+                          "no-new-privileges=true")
                for x in browser.get("security_opt", [])):
         errors.append("Browser must set no-new-privileges")
     mounts = browser.get("volumes", [])
