@@ -1,0 +1,22 @@
+name: Bootstrap CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  foundation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out exact public commit
+        run: |
+          git init .
+          git fetch --no-tags --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "${GITHUB_SHA}"
+      - name: Foundation lint
+        run: python3 scripts/check_bootstrap.py
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -v
