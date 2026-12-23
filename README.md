@@ -1,37 +1,74 @@
 # Agent Browser
 
-An MIT-licensed, self-hosted browser workspace for people and their AI agents. Delegate everyday web tasks, choose your model, and retain control of your browser and personal data.
+Agent Browser is an MIT-licensed, self-hosted workspace for a person and, in
+future, their AI agents. This experimental release runs graphical Chromium
+with a persistent personal profile and an authenticated noVNC viewer. Use
+synthetic data for evaluation. It has not been audited for production.
 
-**Status: bootstrap only.** Browser runtime, Docker Compose deployment, MCP connectivity, extensions, model adapters and privacy controls are planned, not implemented. No production deployment is available.
+## Start on a Linux VPS
 
-## Project goals
+Use a dedicated, patched host with Docker Engine 28 or later, Compose v2,
+Python 3 and working unprivileged user namespaces. Run from the repository
+root on the VPS. Keep the same project name and directory across upgrades.
+Read [the security boundaries](SECURITY.md) before starting.
 
-- A full graphical Chromium browser with persistent profiles, remote manual control, and support for compatible Chrome Web Store extensions.
-- A secure MCP gateway for authorized browser tasks and multiple AI clients.
-- A privacy broker that lets agents request scoped operations without receiving raw personal data by default.
-- Human approval of consequential actions; live task view, pause and stop.
-- Optional autonomous jobs, scheduling, Telegram control and model adapters.
-- Everyday no-code workflows such as comparison and form preparation.
+```sh
+docker compose config --format json | python3 scripts/check_runtime_config.py
+docker compose build
+docker compose run --rm --no-deps viewer password
+docker compose up -d --wait --wait-timeout 90
+docker compose ps
+```
 
-## Quick start (development checks only)
+Choose a unique password from a password manager (20–72 printable ASCII
+characters without spaces). The setup command writes a bcrypt hash into
+the viewer's named volume. No secret belongs in an environment file.
+[.env.example](.env.example) documents the optional host port.
 
-Requires Git and Python 3. Clone this repository, change into its directory, and run:
+On your workstation, forward the viewer over SSH, replacing the example
+destination with your VPS login. Only an SSH client and a browser are needed.
+
+```sh
+ssh -N -o ExitOnForwardFailure=yes -L 127.0.0.1:6080:127.0.0.1:6080 user@vps
+```
+
+Visit [the local viewer](http://127.0.0.1:6080/vnc.html), sign in as
+`viewer` and click **Connect**. Use the numeric loopback address. If you
+exported another `VIEWER_PORT` on the VPS, use that port for the remote
+end of the tunnel. Never publish the viewer through a public proxy.
+
+```sh
+docker compose restart
+docker compose stop
+docker compose up -d --wait
+```
+
+The `personal` named volume holds Chromium's user data, including extension
+state and settings. Removing volumes destroys stored data. See the
+[operations and test guide](docs/runtime-preflight.md) for password
+rotation, sandbox checks, recovery and the synthetic Manifest V3 test.
+
+## Verification
 
 ```sh
 python3 scripts/check_bootstrap.py
-python3 -m unittest discover -s tests -v
+python3 -B -m unittest discover -s tests -v
 ```
 
-A five-minute Docker Compose quick start is a future runtime milestone; there is no compose file yet.
+The offline tests require no Docker daemon. With the synthetic session
+running, use `python3 -B tests/live_viewer.py -v` on the VPS to check
+authentication and the WebSocket connection.
 
-## Design boundaries
+## Roadmap
 
-See [privacy and extensions design](docs/privacy-and-extensions.md). Browser compatibility and privacy controls require end-to-end verification; no claim of universal extension support or zero disclosure is made. Use only authorized accounts and services.
+MCP, model adapters, approval flows, scheduling, Telegram, an isolated
+agent profile and a privacy broker remain future work. See
+[privacy and extensions](docs/privacy-and-extensions.md) for the design.
+Extension compatibility depends on the browser build and external services.
 
-## Contributing
+## Contributing and license
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
-
-## License
-
-[MIT](LICENSE). Third-party components retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Original code uses the
+[MIT license](LICENSE). [Third-party notices](THIRD_PARTY_NOTICES.md)
+cover separately licensed components and the adapted seccomp policy.
