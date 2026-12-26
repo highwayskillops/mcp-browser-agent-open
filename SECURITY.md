@@ -57,3 +57,24 @@ Future agents and vaults must have separate services, identities, storage,
 networks and access controls. Never share the personal profile, display,
 RFB socket, credentials or debugging access with them. This deployment
 provides no automated approval, redaction or multi-tenant isolation.
+
+## Offline MCP fixture
+
+Use only the [disconnected Compose project](docs/mcp.md). Treat the test
+client, gateway and ephemeral browser as one trusted synthetic test
+environment. No remote client, personal data, uploads, extensions, actions,
+credentials for other services or vault operations are supported. The
+agent service has a different UID, private process and network namespaces,
+no volume mounts, a read-only image and bounded temporary storage. The
+browser uses its own temporary home, the project's Chromium seccomp policy
+and an inherited debugging pipe. No debugging socket or model-controlled
+browser command is exposed. Keep the sandbox enabled.
+
+Every HTTPS request needs a scoped bearer credential. A session identifier
+alone grants nothing. The harness uses a fresh certificate and credentials
+per run and verifies the certificate and IP. Do not forward this listener,
+add network interfaces, enable debug output or expose the harness to an
+untrusted client. A compromised test process, host or Docker administrator
+is outside this boundary. Static test tokens do not implement OAuth,
+revocation, durable audit or multi-tenant protection. The output allowlist
+covers one immutable fixture only. It cannot sanitize arbitrary pages.

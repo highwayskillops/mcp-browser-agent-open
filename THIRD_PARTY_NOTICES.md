@@ -1,9 +1,9 @@
 # Third-party notices
 
 Original project code and the synthetic extension are MIT licensed. The
-supervisor and tests use the Python standard library. No third-party
-application library was added. The only adapted third-party file in Git
-is the seccomp configuration. System programs run separately and retain
+desktop supervisor and its tests use the Python standard library. The
+MCP experiment has no runtime npm dependencies. The only adapted
+third-party file in Git is the seccomp configuration. System programs run separately and retain
 their own terms. No GPL or AGPL implementation is copied into this repository.
 
 ## Seccomp policy
@@ -60,3 +60,44 @@ installation information, multimedia patents and trademark requirements.
 The inventory is not a legal clearance for all transitive components.
 Docker Engine, Compose, Docker's injected init, SSH, Git and test tools are
 host-provided and are not distributed by the project.
+
+## Offline MCP test dependencies
+
+The [lockfile](mcp/package-lock.json) fixes the entire npm build graph,
+including tarball integrity. No npm package is copied into the runtime
+from node_modules. Retain all copyright notices, permission grants,
+disclaimers and applicable licenses when redistributing tools.
+
+| Build dependency | Role | License and attribution |
+| --- | --- | --- |
+| [TypeScript 5.9.3](https://www.npmjs.com/package/typescript/v/5.9.3) | Direct compiler | Apache-2.0, Microsoft. Keep LICENSE.txt and ThirdPartyNoticeText.txt including DefinitelyTyped, Unicode data and WebGL notices with the compiler. |
+| [@types/node 24.10.1](https://www.npmjs.com/package/@types/node/v/24.10.1) | Direct declarations | MIT, DefinitelyTyped contributors. Retain LICENSE. |
+| [undici-types 7.16.0](https://www.npmjs.com/package/undici-types/v/7.16.0) | Transitive declarations via @types/node | MIT, Undici contributors. Retain LICENSE. |
+
+The [Dockerfile](mcp/Dockerfile) pins the Debian base listed above and
+the [Node.js official image](https://hub.docker.com/_/node) at
+`24.22.3-trixie-slim@sha256:4d00acb4bcc42c454c4eb801526f7ad7f772ea3bd4fd168c5cc2e384abcbb9d4`.
+Node.js is an independent runtime (MIT core, Node.js contributors, with
+separately licensed components). The binary's full [license and bundled
+notices](https://github.com/nodejs/node/blob/v24.22.3/LICENSE) are copied
+to /usr/local/LICENSE.node. npm 11.19.1 is a build tool only. The runtime
+uses Debian Chromium under the terms above and [OpenSSL](https://tracker.debian.org/pkg/openssl)
+3.5.10-1~deb13u1 (Apache-2.0 upstream, preserve notices and review Debian
+packaging separately) to issue disposable test certificates.
+DejaVu fonts 2.37-8 retain the Bitstream Vera notices and naming and
+standalone sale restrictions. See the [MCP package inventory](docs/mcp-packages.tsv)
+for all 249 installed Debian packages and indicative license headers.
+Consult the full package copyrights before redistribution. The same local
+execution and redistribution limits apply to this image.
+
+### Excluded dependency
+
+The official [Playwright MCP package](https://www.npmjs.com/package/@playwright/mcp/v/0.0.88)
+declares Apache-2.0 and depends on playwright and playwright-core
+1.67.0-alpha-2026-12-17, both Apache-2.0 at package level. The latter's
+lib/utilsBundle.js.LICENSE includes ISC (e.g. graceful-fs 4.2.11)
+and Blue Oak Model License 1.0.0 (minimatch 11.0.10). The playwright
+transform bundle includes caniuse-lite 1.0.30001810 under CC BY 4.0.
+These fall outside the allowed application licenses. None of these
+packages or their code is included. Require a reviewed compatible build
+or an explicit license policy decision before integrating this component.
