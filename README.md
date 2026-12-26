@@ -59,10 +59,18 @@ The offline tests require no Docker daemon. With the synthetic session
 running, use `python3 -B tests/live_viewer.py -v` on the VPS to check
 authentication and the WebSocket connection.
 
+## Optional offline MCP experiment
+
+Run the [HTTPS fixture check](docs/mcp.md) separately on a disposable
+Linux test host. It starts a client and a gateway on container loopback,
+reads one built-in title with a fresh Chromium and exits. No ports,
+desktop volumes or live sites are involved. The Playwright MCP dependency
+is blocked on bundled licenses. There is no client interoperability claim.
+
 ## Roadmap
 
-MCP, model adapters, approval flows, scheduling, Telegram, an isolated
-agent profile and a privacy broker remain future work. See
+Playwright MCP, remote access for agents, model adapters, approval flows,
+scheduling, Telegram and a privacy broker remain future work. See
 [privacy and extensions](docs/privacy-and-extensions.md) for the design.
 Extension compatibility depends on the browser build and external services.
 
