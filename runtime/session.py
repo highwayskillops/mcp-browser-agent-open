@@ -48,19 +48,41 @@ def display_ready():
 
 
 def rfb_ready():
-    with socket.socket(socket.AF_UNIX) as connection:
-        connection.settimeout(2)
-        connection.connect(str(RFB))
-        # Finish RFB 3.8 security negotiation. Dropping the connection at
-        # the banner counts as an auth failure and can lock out the viewer.
-        version = b"RFB 003.008\n"
-        if connection.recv(12, socket.MSG_WAITALL) != version:
-            return False
-        connection.sendall(version)
-        if connection.recv(2, socket.MSG_WAITALL) != b"\x01\x01":
-            return False
-        connection.sendall(b"\x01")
-        return connection.recv(4, socket.MSG_WAITALL) == bytes(4)
+    deadline = time.monotonic() + 2
+
+    def remaining():
+        seconds = deadline - time.monotonic()
+        if seconds <= 0:
+            raise TimeoutError
+        return seconds
+
+    def expect(expected):
+        data = bytearray()
+        while len(data) < len(expected):
+            connection.settimeout(remaining())
+            chunk = connection.recv(len(expected) - len(data))
+            if not chunk:
+                return False
+            data.extend(chunk)
+        return data == expected
+
+    try:
+        with socket.socket(socket.AF_UNIX) as connection:
+            connection.settimeout(remaining())
+            connection.connect(str(RFB))
+            # Negotiate RFB 3.8 with the socket-only server under one deadline.
+            version = b"RFB 003.008\n"
+            if not expect(version):
+                return False
+            connection.settimeout(remaining())
+            connection.sendall(version)
+            if not expect(b"\x01\x01"):
+                return False
+            connection.settimeout(remaining())
+            connection.sendall(b"\x01")
+            return expect(bytes(4)) and time.monotonic() < deadline
+    except OSError:
+        return False
 
 
 def check_browser():

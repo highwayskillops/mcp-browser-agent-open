@@ -62,7 +62,40 @@ class SessionTests(unittest.TestCase):
             self.assertEqual([c.args[0] for c in connection.sendall.call_args_list],
                              [version, bytes([1])])
 
-    def test_rfb_lockout_is_unhealthy(self):
+    def test_fragmented_rfb_responses(self):
+        replies = [b"RFB 003.008\n", bytes([1, 1]), bytes(4)]
+        for index, reply in enumerate(replies):
+            for cut in range(1, len(reply)):
+                with self.subTest(index=index, cut=cut), patch("socket.socket") as factory:
+                    connection = factory.return_value.__enter__.return_value
+                    parts = replies.copy()
+                    parts[index:index + 1] = [reply[:cut], reply[cut:]]
+                    connection.recv.side_effect = parts
+                    self.assertTrue(session.rfb_ready())
+
+    def test_rfb_rejects_eof_and_invalid_data_at_each_stage(self):
+        replies = [b"RFB 003.008\n", bytes([1, 1]), bytes(4)]
+        for index, reply in enumerate(replies):
+            for parts in ([reply[:1], b""], [b"!" * len(reply)], [TimeoutError()]):
+                with self.subTest(index=index, parts=parts), patch("socket.socket") as factory:
+                    connection = factory.return_value.__enter__.return_value
+                    connection.recv.side_effect = replies[:index] + parts
+                    self.assertFalse(session.rfb_ready())
+
+    def test_rfb_deadline_covers_all_stages(self):
+        now = [0.0]
+        replies = iter([b"RFB 003.008\n", bytes([1, 1]), bytes(4)])
+
+        def slow_reply(*args):
+            now[0] += 0.8
+            return next(replies)
+
+        with patch("socket.socket") as factory, patch("time.monotonic", lambda: now[0]):
+            connection = factory.return_value.__enter__.return_value
+            connection.recv.side_effect = slow_reply
+            self.assertFalse(session.rfb_ready())
+
+    def test_rfb_wrong_version_is_unhealthy(self):
         with patch("socket.socket") as factory:
             connection = factory.return_value.__enter__.return_value
             connection.recv.return_value = b"RFB 003.003\n"

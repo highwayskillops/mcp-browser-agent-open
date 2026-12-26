@@ -5,22 +5,32 @@ Follow the [VPS quick start](../README.md) in a clean checkout. The
 
 ## Before startup
 
-```sh
+```bash
+set -euo pipefail
 docker --version
 docker compose version
 timeout 15s docker info
-python3 scripts/check_bootstrap.py
+python3 -B scripts/check_bootstrap.py
 python3 -B -m unittest discover -s tests -v
-docker compose config --format json | python3 scripts/check_runtime_config.py
+docker compose config --format json | python3 -B scripts/check_runtime_config.py
+VIEWER_PORT=16080 docker compose config --format json | python3 -B scripts/check_runtime_config.py
 ```
 
-The preflight checks selected normalized Compose invariants. Check the
-rendered configuration after any override. Require one published TCP port
-on 127.0.0.1, two non-root services, no added capabilities or host
-namespaces, and no access to the Docker socket. Only the browser mounts
-`personal` at `/data/profile`. Only the gateway mounts `viewer_auth`.
-The shared `rfb` volume carries a Unix socket. Never scale the services
-or start two browsers on one volume.
+Run the preflight from the repository root after every override. It requires
+both services, non-root numeric identities, dropped capabilities,
+no-new-privileges, no host namespaces and enabled health checks. It compares
+the browser's seccomp option to the project path. Inspect the policy file and
+verify the running sandbox separately. Never mount the Docker socket.
+
+The browser and viewer must use separate networks, including the implicit
+default network. Only the viewer may publish one TCP mapping from
+`127.0.0.1:${VIEWER_PORT:-6080}` to port 6080. Use the project volume keys.
+Only the browser mounts `personal` at `/data/profile`. Only the viewer mounts
+`viewer_auth` at `/data/auth`. Both mounts are writable. Both services mount
+`rfb` at `/data/rfb`, writable for the browser and read-only for the viewer.
+The preflight rejects reuse of these volumes at other paths, including
+aliases with the same Docker name. Never scale either service or start two
+browsers on one volume.
 
 The browser needs kernel support and local policy permission for
 unprivileged user namespaces. Use a maintained VPS kernel and verify
@@ -46,10 +56,14 @@ docker compose exec viewer cat /proc/net/tcp /proc/net/tcp6
 ```
 
 The live tests prompt for the password and check denied requests,
-authenticated resources, cross-origin rejection and an RFB banner through
-the authenticated WebSocket. Run on the VPS, with the same host port as
-Compose. Never pass the password in arguments. Check from a second host
-that the viewer is unreachable without SSH. Expect no TCP listener for
+authenticated resources and cross-origin rejection. The WebSocket test
+completes RFB 3.8 negotiation, requires a successful SecurityResult, sends
+a shared ClientInit and reads ServerInit with nonzero dimensions. A separate
+test repeats this exchange on three fresh connections. Repeat the suite
+after `docker compose restart` and `docker compose up -d --wait`.
+Run on the VPS with the same host port as Compose. Never pass the password
+in arguments. Check from a second host that the viewer is unreachable
+without SSH. Expect no TCP listener for
 VNC, X11 or CDP. Container DNS may use a loopback listener. Inside the
 viewer, nginx listens on 6080 and websockify on 127.0.0.1:6081.
 
@@ -58,7 +72,8 @@ network isolation and Seccomp-BPF. Investigate any missing protection
 before using the deployment. Check `chrome://version` for the personal
 profile path. The health checks probe X11, the Chromium profile window,
 RFB security negotiation, a Basic challenge, the verifier and websockify.
-They cannot establish renderer confinement or end-to-end UI behavior.
+The socket probe accepts partial reads within one two-second deadline.
+These checks cannot establish renderer confinement or end-to-end UI behavior.
 
 ## Synthetic Manifest V3 persistence test
 
