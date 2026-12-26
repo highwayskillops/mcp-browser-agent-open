@@ -1,0 +1,63 @@
+x-session: &session
+  user: "10001:10001"
+  init: true
+  cap_drop: [ALL]
+  restart: unless-stopped
+  stop_grace_period: 45s
+  ulimits:
+    core: 0
+
+services:
+  browser:
+    hostname: personal-browser
+    <<: *session
+    build:
+      context: .
+      dockerfile: runtime/Dockerfile
+      target: browser
+    security_opt:
+      - no-new-privileges:true
+      - seccomp=./runtime/chromium-seccomp.json
+    shm_size: 1gb
+    volumes:
+      - personal:/data/profile
+      - rfb:/data/rfb
+    healthcheck:
+      test: ["CMD", "python3", "-IB", "/opt/runtime/session.py", "check-browser"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+  viewer:
+    <<: *session
+    build:
+      context: .
+      dockerfile: runtime/Dockerfile
+      target: viewer
+    security_opt: [no-new-privileges:true]
+    depends_on:
+      browser:
+        condition: service_healthy
+    networks: [gateway]
+    ports:
+      - target: 6080
+        host_ip: 127.0.0.1
+        published: "${VIEWER_PORT:-6080}"
+    volumes:
+      - rfb:/data/rfb:ro
+      - viewer_auth:/data/auth
+    healthcheck:
+      test: ["CMD", "python3", "-IB", "/opt/runtime/session.py", "check-viewer"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  personal:
+  rfb:
+  viewer_auth:
+
+networks:
+  gateway:

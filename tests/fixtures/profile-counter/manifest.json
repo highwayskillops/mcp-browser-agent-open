@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Agent Browser Profile Counter",
+  "version": "1.0.0",
+  "description": "Synthetic local extension for profile persistence testing.",
+  "permissions": ["storage"],
+  "action": {"default_popup": "popup.html"}
+}

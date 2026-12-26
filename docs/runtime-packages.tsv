@@ -1,0 +1,354 @@
+Service	Binary	Version	Source	Source version	Debian copyright license headers (indicative)
+viewer	adduser	3.152	adduser	3.152	GPL-2+
+browser	adwaita-icon-theme	48.1-1	adwaita-icon-theme	48.1-1	CC-BY-3.0-US | CC-BY-SA-2.0-IT | CC-BY-SA-3.0 or LGPL-3, and CC-BY-SA-4.0 | CC-BY-SA-3.0-US | CC-BY-SA-3.0-US or LGPL-3 | CC-BY-SA-3.0-Unported | CC-BY-SA-4.0 | GFDL-1.2+ | GPL-2 | GPL-3+ | GPL-unspecified
+viewer	apache2-utils	2.4.72-1~deb13u1	apache2	2.4.72-1~deb13u1	Apache-2.0 | Apache-2.0 and BSD-3-clause-Cambridge | Apache-2.0 and Cisco | Apache-2.0 and Haines | Apache-2.0 and MD5 | Apache-2.0 and Zeus | Apache-2.0 or GPL-2+ | BSD-2-clause-Darwin | BSD-3-clause-Cambridge | BSD-3-clause-Smrgrav | Cisco | Custom | Expat | GPL-2+ | GPL-3+ | GPL-3+ or Custom | Haines | MD5 | PCRE | Zeus
+browser,viewer	apt	3.0.4	apt	3.0.4	BSD-3-clause | Expat | GPL-2 | GPL-2+ | GPL-2+ and curl | curl
+browser	at-spi2-common	2.56.2-1+deb13u2	at-spi2-core	2.56.2-1+deb13u2	AFL-2.1 | AFL-2.1 or GPL-2+ | GPL-2 | GPL-2+ | LGPL-2+ | LGPL-2.1+ | public-domain
+browser,viewer	base-files	13.8+deb13u8	base-files	13.8+deb13u8	GPL-2+ | verbatim
+browser,viewer	base-passwd	3.6.7	base-passwd	3.6.7	GPL-2 | public-domain
+browser,viewer	bash	5.2.37-2+b10	bash	5.2.37-2	BSD-4-clause-UC | BSD-4-clause-UC and MIT-like | GFDL-NIV-1.3 | GPL-2+ | GPL-3+ | GPL-3+ with Bison exception | Latex2e | MIT-like | permissive
+browser,viewer	bsdutils	1:2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+browser,viewer	ca-certificates	20250419+deb13u1	ca-certificates	20250419+deb13u1	GPL-2+ | MPL-2.0
+browser	chromium	156.0.8078.159-1~deb13u1	chromium	156.0.8078.159-1~deb13u1	Apache-2.0 | Apple-license | BSD-2-clause | BSD-3-clause | BSL-1 | GPL-2+ | GPL-2.0 | GPL-3+ | ICU | ISC | LGPL-2 | LGPL-2+ | LGPL-2.0+ | LGPL-2.1 | LGPL-2.1+ | MIT | MPL-1.1 | MPL-1.1 or GPL-2+ or LGPL-2.1+ | MPL-1.1 or GPL-2.0 or LGPL-2.1 | MPL-2.0 | Ms-PL | Public-domain | Unicode | zlib
+browser	chromium-common	156.0.8078.159-1~deb13u1	chromium	156.0.8078.159-1~deb13u1	Apache-2.0 | Apple-license | BSD-2-clause | BSD-3-clause | BSL-1 | GPL-2+ | GPL-2.0 | GPL-3+ | ICU | ISC | LGPL-2 | LGPL-2+ | LGPL-2.0+ | LGPL-2.1 | LGPL-2.1+ | MIT | MPL-1.1 | MPL-1.1 or GPL-2+ or LGPL-2.1+ | MPL-1.1 or GPL-2.0 or LGPL-2.1 | MPL-2.0 | Ms-PL | Public-domain | Unicode | zlib
+browser,viewer	coreutils	9.7-3	coreutils	9.7-3	BSD-4-clause-UC | FSFULLR | GFDL-NIV-1.3 | GPL-3+ | GPL-3+ and BSD-4-clause-UC | GPL-3+ and ISC | ISC
+browser,viewer	dash	0.5.12-12	dash	0.5.12-12	BSD-3-Clause | BSD-3-clause | GPL-2+ | public-domain
+browser	dbus	1.16.6-0+deb13u1	dbus	1.16.6-0+deb13u1	AFL-2.1 | BSD-3-clause | BSD-3-clause and BSD-3-clause-generic | BSD-3-clause-generic | Expat | GPL-2+ | GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish | LGPL-2.1+ | Tcl-BSDish | g10-permissive
+browser	dbus-bin	1.16.6-0+deb13u1	dbus	1.16.6-0+deb13u1	AFL-2.1 | BSD-3-clause | BSD-3-clause and BSD-3-clause-generic | BSD-3-clause-generic | Expat | GPL-2+ | GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish | LGPL-2.1+ | Tcl-BSDish | g10-permissive
+browser	dbus-daemon	1.16.6-0+deb13u1	dbus	1.16.6-0+deb13u1	AFL-2.1 | BSD-3-clause | BSD-3-clause and BSD-3-clause-generic | BSD-3-clause-generic | Expat | GPL-2+ | GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish | LGPL-2.1+ | Tcl-BSDish | g10-permissive
+browser	dbus-session-bus-common	1.16.6-0+deb13u1	dbus	1.16.6-0+deb13u1	AFL-2.1 | BSD-3-clause | BSD-3-clause and BSD-3-clause-generic | BSD-3-clause-generic | Expat | GPL-2+ | GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish | LGPL-2.1+ | Tcl-BSDish | g10-permissive
+browser	dbus-system-bus-common	1.16.6-0+deb13u1	dbus	1.16.6-0+deb13u1	AFL-2.1 | BSD-3-clause | BSD-3-clause and BSD-3-clause-generic | BSD-3-clause-generic | Expat | GPL-2+ | GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish | LGPL-2.1+ | Tcl-BSDish | g10-permissive
+browser	dbus-user-session	1.16.6-0+deb13u1	dbus	1.16.6-0+deb13u1	AFL-2.1 | BSD-3-clause | BSD-3-clause and BSD-3-clause-generic | BSD-3-clause-generic | Expat | GPL-2+ | GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish | LGPL-2.1+ | Tcl-BSDish | g10-permissive
+browser	dconf-gsettings-backend	0.40.0-5	dconf	0.40.0-5	GPL-3 | LGPL-2+
+browser	dconf-service	0.40.0-5	dconf	0.40.0-5	GPL-3 | LGPL-2+
+browser,viewer	debconf	1.5.91	debconf	1.5.91	BSD-2-clause
+browser,viewer	debian-archive-keyring	2025.1	debian-archive-keyring	2025.1	See copyright
+browser,viewer	debianutils	5.23.2	debianutils	5.23.2	GPL-2+ | SMAIL-GPL | public-domain
+browser,viewer	diffutils	1:3.10-4	diffutils	1:3.10-4	FSFAP | FSFULLR | GFDL-NIV-1.3 | GPL-2+ | GPL-3+ | GPL-3+ and FSFULLR | GPL-3+ with autoconf exception | GPL-3+ with texinfo exception | LGPL-2.0+ | LGPL-2.1+ | LGPL-3.0+ | LGPL-3.0+ or GPL-2+ | X11 | public-domain
+browser,viewer	dpkg	1.22.22	dpkg	1.22.22	GPL-2+ | public-domain-s-s-d
+browser,viewer	findutils	4.10.0-3	findutils	4.10.0-3	BSD-3-clause | BSD-3-clause or GPL-3+ | BSD-3-clause or LGPL-2.1+ | BSD-3-clause or LGPL-3+ | FSFAP | FSFULLR | FSFULLR or GPL or LGPL | GFDL-NIV-1.3+ | GFDL-NIV-1.3+ or GFDL-NIV-1.3+ | GPL | GPL with automake exception | GPL-2+ | GPL-2+ with Autoconf-data exception | GPL-3+ | GPL-3+ with Autoconf-data exception | GPL-3+ with Bison-2.2 exception | ISC | ISC or LGPL-2.1+ | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3 | LGPL-3+ | X11 | public-domain
+browser	fontconfig	2.15.0-2.3	fontconfig	2.15.0-2.3	See copyright
+browser	fontconfig-config	2.15.0-2.3	fontconfig	2.15.0-2.3	See copyright
+browser	fonts-liberation	1:2.1.5-3	fonts-liberation	1:2.1.5-3	GPL-2+ | SIL-OFL-1.1
+browser	fonts-urw-base35	20200910-8	fonts-urw-base35	20200910-8	AGPL-3 | AGPL-3 with Font exception | CC-BY-4.0 | GPL-2+
+browser,viewer	gcc-14-base	14.2.0-19	gcc-14	14.2.0-19	See copyright
+browser,viewer	grep	3.11-4	grep	3.11-4	GPL-3+
+browser	gtk-update-icon-cache	4.18.6+ds-2	gtk4	4.18.6+ds-2	Apache-2.0 | Apache-2.0 with LLVM exception | BSD-3-clause-Google | CC0-1.0 | Expat | GPL-3+ | LGPL-2+ | LGPL-2.1+ | Unicode-DFS-2016 | X11R5-permissive | ZPL-2.1 | lcs-telegraphics-permissive | sun-permissive
+browser,viewer	gzip	1.13-1+deb13u1	gzip	1.13-1+deb13u1	FSF-manpages | GFDL-1.3+-no-invariant | GPL-3+
+browser	hicolor-icon-theme	0.18-2	hicolor-icon-theme	0.18-2	GPL-2+
+browser,viewer	hostname	3.25	hostname	3.25	GPL-2
+browser,viewer	init-system-helpers	1.69~deb13u1	init-system-helpers	1.69~deb13u1	BSD-3-clause | GPL-2+
+viewer	iproute2	6.15.0-1	iproute2	6.15.0-1	GPL-2
+browser,viewer	libacl1	2.3.2-2+b1	acl	2.3.2-2	GPL-2+ | LGPL-2+
+browser	libapparmor1	4.1.0-1	apparmor	4.1.0-1	BSD-3-clause | BSD-3-clause or GPL-2+ | GPL-2 | GPL-2+ | LGPL-2.1+
+viewer	libapr1t64	1.7.5-1	apr	1.7.5-1	See copyright
+viewer	libaprutil1t64	1.6.3-3+deb13u1	apr-util	1.6.3-3+deb13u1	See copyright
+browser,viewer	libapt-pkg7.0	3.0.4	apt	3.0.4	BSD-3-clause | Expat | GPL-2 | GPL-2+ | GPL-2+ and curl | curl
+browser	libasound2-data	1.2.14-1+deb13u1	alsa-lib	1.2.14-1+deb13u1	LGPL-2.1+
+browser	libasound2t64	1.2.14-1+deb13u1	alsa-lib	1.2.14-1+deb13u1	LGPL-2.1+
+browser	libasyncns0	0.8-6+b5	libasyncns	0.8-6	LGPL-2.1+
+browser	libatk-bridge2.0-0t64	2.56.2-1+deb13u2	at-spi2-core	2.56.2-1+deb13u2	AFL-2.1 | AFL-2.1 or GPL-2+ | GPL-2 | GPL-2+ | LGPL-2+ | LGPL-2.1+ | public-domain
+browser	libatk1.0-0t64	2.56.2-1+deb13u2	at-spi2-core	2.56.2-1+deb13u2	AFL-2.1 | AFL-2.1 or GPL-2+ | GPL-2 | GPL-2+ | LGPL-2+ | LGPL-2.1+ | public-domain
+browser	libatomic1	14.2.0-19	gcc-14	14.2.0-19	See copyright
+browser	libatspi2.0-0t64	2.56.2-1+deb13u2	at-spi2-core	2.56.2-1+deb13u2	AFL-2.1 | AFL-2.1 or GPL-2+ | GPL-2 | GPL-2+ | LGPL-2+ | LGPL-2.1+ | public-domain
+browser,viewer	libattr1	1:2.5.2-3	attr	1:2.5.2-3	GPL-2+ | LGPL-2+
+browser,viewer	libaudit-common	1:4.0.2-2+deb13u1	audit	1:4.0.2-2+deb13u1	GPL-2 | LGPL-2.1
+browser,viewer	libaudit1	1:4.0.2-2+deb13u1	audit	1:4.0.2-2+deb13u1	GPL-2 | LGPL-2.1
+browser	libavahi-client3	0.8-16	avahi	0.8-16	See copyright
+browser	libavahi-common-data	0.8-16	avahi	0.8-16	See copyright
+browser	libavahi-common3	0.8-16	avahi	0.8-16	See copyright
+viewer	libblas3	3.12.1-6	lapack	3.12.1-6	BSD-3-clause | BSD-3-clause-intel
+browser,viewer	libblkid1	2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+viewer	libbpf1	1:1.5.0-3	libbpf	1.5.0-3	BSD-2-Clause | BSD-3-Clause | GPL-2 with Linux-syscall-note exception | GPL-2 with Linux-syscall-note exception OR BSD-3-Clause | GPL-2+ | GPL-2.0 | LGPL-2.1 | LGPL-2.1 or BSD-2-Clause
+browser,viewer	libbrotli1	1.1.0-2+deb13u1	brotli	1.1.0-2+deb13u1	MIT
+browser,viewer	libbsd0	0.12.2-2	libbsd	0.12.2-2	BSD-2-clause | BSD-2-clause-NetBSD | BSD-2-clause-author | BSD-2-clause-verbatim | BSD-3-clause | BSD-3-clause-John-Birrell | BSD-3-clause-Regents | BSD-3-clause-Regents and BSD-2-clause-NetBSD | BSD-3-clause-author | BSD-5-clause-Peter-Wemm | Beerware | Expat | ISC | ISC-Original | public-domain
+browser,viewer	libbz2-1.0	1.0.8-6	bzip2	1.0.8-6	BSD-variant | GPL-2
+browser,viewer	libc-bin	2.41-12+deb13u6	glibc	2.41-12+deb13u6	BSD-2-clause | BSD-2-clause or GPL-2 | BSD-3-clause-Berkeley | BSD-3-clause-Berkeley and BSD-3-clause-WIDE | BSD-3-clause-Berkeley and DEC | BSD-3-clause-Berkeley and DEC and IBM and ISC | BSD-3-clause-Berkeley and DEC and ISC | BSD-3-clause-Berkeley and DEC and ISC and LGPL-2.1+ | BSD-3-clause-Berkeley and DEC and LGPL-2.1+ | BSD-3-clause-Berkeley and ISC | BSD-3-clause-Berkeley and LGPL-2.1+ | BSD-3-clause-Berkeley and LGPL-2.1+ and Univ-Coimbra | BSD-3-clause-Carnegie | BSD-3-clause-Oracle | BSD-3-clause-WIDE | BSD-like-Spencer | BSL-1.0 | CORE-MATH | Carnegie | Carnegie and LGPL-2.1+ | DEC | FSFAP | GPL-2 | GPL-2+ | GPL-2+-with-link-exception | GPL-3+ | IBM | IBM and ISC | ISC | ISC and LGPL-2.1+ | Inner-Net | Inner-Net and LGPL-2.1+ | LGPL-2+ | LGPL-2.1+ | LGPL-2.1+ and GPL-2 | LGPL-2.1+ and SunPro | LGPL-2.1+-with-link-exception | LGPL-3+ | MIT-like-Lord | PCRE | SunPro | Unicode-DFS-2016 | Univ-Coimbra | public-domain
+browser,viewer	libc6	2.41-12+deb13u6	glibc	2.41-12+deb13u6	BSD-2-clause | BSD-2-clause or GPL-2 | BSD-3-clause-Berkeley | BSD-3-clause-Berkeley and BSD-3-clause-WIDE | BSD-3-clause-Berkeley and DEC | BSD-3-clause-Berkeley and DEC and IBM and ISC | BSD-3-clause-Berkeley and DEC and ISC | BSD-3-clause-Berkeley and DEC and ISC and LGPL-2.1+ | BSD-3-clause-Berkeley and DEC and LGPL-2.1+ | BSD-3-clause-Berkeley and ISC | BSD-3-clause-Berkeley and LGPL-2.1+ | BSD-3-clause-Berkeley and LGPL-2.1+ and Univ-Coimbra | BSD-3-clause-Carnegie | BSD-3-clause-Oracle | BSD-3-clause-WIDE | BSD-like-Spencer | BSL-1.0 | CORE-MATH | Carnegie | Carnegie and LGPL-2.1+ | DEC | FSFAP | GPL-2 | GPL-2+ | GPL-2+-with-link-exception | GPL-3+ | IBM | IBM and ISC | ISC | ISC and LGPL-2.1+ | Inner-Net | Inner-Net and LGPL-2.1+ | LGPL-2+ | LGPL-2.1+ | LGPL-2.1+ and GPL-2 | LGPL-2.1+ and SunPro | LGPL-2.1+-with-link-exception | LGPL-3+ | MIT-like-Lord | PCRE | SunPro | Unicode-DFS-2016 | Univ-Coimbra | public-domain
+browser	libcairo-gobject2	1.18.4-1+b1	cairo	1.18.4-1	See copyright
+browser	libcairo2	1.18.4-1+b1	cairo	1.18.4-1	See copyright
+browser,viewer	libcap-ng0	0.8.5-4+b1	libcap-ng	0.8.5-4	GPL-2+ | GPL-3 | LGPL-2.1+
+browser,viewer	libcap2	1:2.75-10+deb13u1+b3	libcap2	1:2.75-10+deb13u1	BSD-3-clause | BSD-3-clause or GPL-2 | BSD-3-clause or GPL-2+ | GPL-2 | GPL-2+
+viewer	libcap2-bin	1:2.75-10+deb13u1+b3	libcap2	1:2.75-10+deb13u1	BSD-3-clause | BSD-3-clause or GPL-2 | BSD-3-clause or GPL-2+ | GPL-2 | GPL-2+
+viewer	libcares2	1.34.9-1~deb13u1	c-ares	1.34.9-1~deb13u1	APSL-2.0 | BSD-3-clause | Expat | Expat or ISC | FSFAP | FSFUL | FSFULLR | GPL-2+ with Autoconf-data exception | GPL-2+ with Libtool exception | GPL-3+ with Autoconf-2.0~Archive exception | GPL-3+ with Autoconf-data exception | ISC | LGPL-2.1+ | X11
+browser	libcloudproviders0	0.3.6-2	libcloudproviders	0.3.6-2	LGPL-3+
+browser	libcolord2	1.4.7-3	colord	1.4.7-3	CC0-1.0 | CC0-1.0 and NPES | GFDL-NIV | GPL-2+ | LGPL-2.1+ | NPES
+browser,viewer	libcom-err2	1.47.2-3+b12	e2fsprogs	1.47.2-3	0BSD | Apache-2 | BSD-3-Clause | BSD-3-Clause-Variant | BSD-4-Clause-CMU | Expat | GPL or MIT-US-export | GPL-2 | GPL-2+ | GPL-2+ with Texinfo exception | ISC | Kazlib | LGPL-2 | Latex2e
+browser,viewer	libcrypt1	1:4.4.38-1	libxcrypt	1:4.4.38-1	See copyright
+browser	libcups2t64	2.4.10-3+deb13u2	cups	2.4.10-3+deb13u2	Apache-2.0 | Apache-2.0-with-GPL2-LGPL2-Exception | Apache-2.0-with-GPL2-LGPL2-Exception or BSD-2-clause | BSD-2-Clause | FSFUL | Zlib
+browser	libdatrie1	0.2.13-3+b1	libdatrie	0.2.13-3	GPL-2+ | LGPL-2.1+
+browser	libdav1d7	1.5.1-1	dav1d	1.5.1-1	BSD-2-clause | ISC | ISC and BSD-2-clause | public-domain
+browser,viewer	libdb5.3t64	5.3.28+dfsg2-9	db5.3	5.3.28+dfsg2-9	Artistic or BSD-3-clause | BSD-3-clause | BSD-3-clause-fjord | GPL | GPL or Artistic | GPL-3 | MIT-old | Ms-PL | Sleepycat | Sleepycat and BSD-3-clause | TCL-like | X11 | zlib
+browser	libdbus-1-3	1.16.6-0+deb13u1	dbus	1.16.6-0+deb13u1	AFL-2.1 | BSD-3-clause | BSD-3-clause and BSD-3-clause-generic | BSD-3-clause-generic | Expat | GPL-2+ | GPL-2+ or AFL-2.1, and Expat and Tcl-BSDish | LGPL-2.1+ | Tcl-BSDish | g10-permissive
+browser	libdconf1	0.40.0-5	dconf	0.40.0-5	GPL-3 | LGPL-2+
+browser	libde265-0	1.1.3-0+deb13u1	libde265	1.1.3-0+deb13u1	BSD-4-clause-UC | Expat | LGPL-2.1+ | LGPL-3+ | other-1 | public-domain
+browser,viewer	libdebconfclient0	0.280	cdebconf	0.280	BSD-2-Clause | BSD-2-clause | GPL-2+
+browser	libdeflate0	1.23-2	libdeflate	1.23-2	Expat
+browser	libdouble-conversion3	3.3.1-1	double-conversion	3.3.1-1	BSD-3-clause
+browser	libdrm-amdgpu1	2.4.124-2	libdrm	2.4.124-2	See copyright
+browser	libdrm-common	2.4.124-2	libdrm	2.4.124-2	See copyright
+browser	libdrm-intel1	2.4.124-2	libdrm	2.4.124-2	See copyright
+browser	libdrm2	2.4.124-2	libdrm	2.4.124-2	See copyright
+browser	libedit2	3.1-20250104-1	libedit	3.1-20250104-1	BSD-3-clause
+browser,viewer	libelf1t64	0.192-4	elfutils	0.192-4	BSD-2-clause | GFDL-NIV-1.3 | GPL-3+ | GPL-3+ with Bison exception | LGPL-2.1+ | LGPL-3+ or GPL-2+
+browser	libepoxy0	1.5.10-2	libepoxy	1.5.10-2	Expat
+browser,viewer	libexpat1	2.9.0-1~deb13u1	expat	2.9.0-1~deb13u1	MIT
+browser,viewer	libffi8	3.4.8-2	libffi	3.4.8-2	Expat | GPL | GPL-2+ | GPL-3+ | MPL-1.1 or GPL-2+ or LGPL-2.1+ | X11 | public-domain
+browser	libfile-readbackwards-perl	1.06-2	libfile-readbackwards-perl	1.06-2	Artistic | Artistic or GPL-1+ | GPL-1+
+browser	libflac14	1.5.0+ds-2	flac	1.5.0+ds-2	BSD-3-clause | GFDL-1.1+ | GPL-2+ | GPL-2+ or LGPL-2.1+ | ISC | LGPL-2+ | LGPL-2.1+ | Public-domain
+browser	libfontconfig1	2.15.0-2.3	fontconfig	2.15.0-2.3	See copyright
+browser	libfontenc1	1:1.1.8-1+b2	libfontenc	1:1.1.8-1	See copyright
+browser	libfreetype6	2.13.3+dfsg-1+deb13u2	freetype	2.13.3+dfsg-1+deb13u2	BSD-3-Clause | BSL-1.0 | Expat | FSFAP | FTL | FTL and Expat | GPL-2+ | GPL-3+ | MIT-Modern-Variant | MIT-SMC | OpenGroup-MIT | Public-Domain | Zlib
+browser	libfribidi0	1.0.16-1	fribidi	1.0.16-1	LGPL-2.1+
+browser	libgbm1	25.0.7-2+deb13u1	mesa	25.0.7-2+deb13u1	Apache-2.0 | BSD-2-clause | BSD-3-google | BSL | GPL | GPL-1+ | GPL-2 | GPL-2 or MIT | Khronos | MIT | MLAA | SGI
+browser,viewer	libgcc-s1	14.2.0-19	gcc-14	14.2.0-19	See copyright
+browser	libgdbm-compat4t64	1.24-2	gdbm	1.24-2	GFDL-NIV-1.3+ | GPL-2+ | GPL-3+
+browser,viewer	libgdbm6t64	1.24-2	gdbm	1.24-2	GFDL-NIV-1.3+ | GPL-2+ | GPL-3+
+browser	libgdk-pixbuf-2.0-0	2.42.12+dfsg-4+deb13u1	gdk-pixbuf	2.42.12+dfsg-4+deb13u1	CC0-1.0 | GPL-2+ | LGPL-2+ | LGPL-2+ and LGPL-2.1+ and CC0-1.0 | LGPL-2.1+
+browser	libgdk-pixbuf2.0-common	2.42.12+dfsg-4+deb13u1	gdk-pixbuf	2.42.12+dfsg-4+deb13u1	CC0-1.0 | GPL-2+ | LGPL-2+ | LGPL-2+ and LGPL-2.1+ and CC0-1.0 | LGPL-2.1+
+viewer	libgfortran5	14.2.0-19	gcc-14	14.2.0-19	See copyright
+browser	libgif7	5.2.2-1+deb13u1	giflib	5.2.2-1+deb13u1	ISC | MIT
+browser	libgl1	1.7.0-1+b2	libglvnd	1.7.0-1	Apache-2.0 | BSD-1-clause | GPL | GPL-3+ | MIT | public-domain
+browser	libgl1-mesa-dri	25.0.7-2+deb13u1	mesa	25.0.7-2+deb13u1	Apache-2.0 | BSD-2-clause | BSD-3-google | BSL | GPL | GPL-1+ | GPL-2 | GPL-2 or MIT | Khronos | MIT | MLAA | SGI
+browser	libglib2.0-0t64	2.84.4-3~deb13u5	glib2.0	2.84.4-3~deb13u5	AFL-2.0 | AFL-2.0 or LGPL-2.1+ | Apache-2.0 with LLVM exception | CC-BY-SA-3.0 | CC0-1.0 | CC0-1.0 or Mingw-PD | Expat | FSFULLR | GPL-2+ | Iconv-PD | Janik-permissive | Janik-permissive and old-glib-tests | Kuchling-PD | LGPL-2+ | LGPL-2.1+ | LGPL-2.1+ and Kuchling-PD and Plumb-PD | LGPL-3+ | Mingw-PD | Plumb-PD | Unicode-DFS-2016 | bzip2-1.0.6 | cmph | old-glib-tests
+browser	libglvnd0	1.7.0-1+b2	libglvnd	1.7.0-1	Apache-2.0 | BSD-1-clause | GPL | GPL-3+ | MIT | public-domain
+browser	libglx-mesa0	25.0.7-2+deb13u1	mesa	25.0.7-2+deb13u1	Apache-2.0 | BSD-2-clause | BSD-3-google | BSL | GPL | GPL-1+ | GPL-2 | GPL-2 or MIT | Khronos | MIT | MLAA | SGI
+browser	libglx0	1.7.0-1+b2	libglvnd	1.7.0-1	Apache-2.0 | BSD-1-clause | GPL | GPL-3+ | MIT | public-domain
+browser,viewer	libgmp10	2:6.3.0+dfsg-3	gmp	2:6.3.0+dfsg-3	GPL-2+ | GPL-2+ or LGPL-3+ | GPL-3+ | GPL-3+ with Bison exception | LGPL-3+
+browser	libgnutls30t64	3.8.9-3+deb13u4	gnutls28	3.8.9-3+deb13u4	Apache-2.0 | BSD-3-Clause | CC0 license | Expat | FSFAP | GPLv3+ | LGPLv2.1+ | LGPLv3+_or_GPLv2+ | Public domain. | The main library is licensed under GNU Lesser | based on Russian standard GOST 28147-89
+browser	libgraphite2-3	1.3.14-2+deb13u1	graphite2	1.3.14-2+deb13u1	Artistic | Artistic or GPL-1+ | GPL-1+ | GPL-2+ | LGPL-2.1+ | LGPL-2.1+ or GPL-2+ or MPL-1.1 | LGPL-2.1+ or MPL-1.1 or GPL-2+ | MPL-1.1 | custom-sil-open-font-license | public-domain
+browser	libgs-common	10.05.1~dfsg-1+deb13u3	ghostscript	10.05.1~dfsg-1+deb13u3	AGPL-3 | AGPL-3+ | AGPL-3+ and FTL | AGPL-3+ with font exception | Apache-2.0 | BSD-3-Clause | BSD-3-Clause~Adobe | Expat | Expat~Ghostgum | Expat~SunSoft | Expat~SunSoft with SunSoft exception | FTL | GAP~configure | GPL-1+ | GPL-2 | GPL-2+ | GPL-3+ | GPL-3+ with Autoconf exception | ISC | LGPL-2.1 | MIT-Open-Group | NTP~Lucent | NTP~WSU | X11 | ZLIB | none | public-domain
+browser	libgs10	10.05.1~dfsg-1+deb13u3	ghostscript	10.05.1~dfsg-1+deb13u3	AGPL-3 | AGPL-3+ | AGPL-3+ and FTL | AGPL-3+ with font exception | Apache-2.0 | BSD-3-Clause | BSD-3-Clause~Adobe | Expat | Expat~Ghostgum | Expat~SunSoft | Expat~SunSoft with SunSoft exception | FTL | GAP~configure | GPL-1+ | GPL-2 | GPL-2+ | GPL-3+ | GPL-3+ with Autoconf exception | ISC | LGPL-2.1 | MIT-Open-Group | NTP~Lucent | NTP~WSU | X11 | ZLIB | none | public-domain
+browser	libgs10-common	10.05.1~dfsg-1+deb13u3	ghostscript	10.05.1~dfsg-1+deb13u3	AGPL-3 | AGPL-3+ | AGPL-3+ and FTL | AGPL-3+ with font exception | Apache-2.0 | BSD-3-Clause | BSD-3-Clause~Adobe | Expat | Expat~Ghostgum | Expat~SunSoft | Expat~SunSoft with SunSoft exception | FTL | GAP~configure | GPL-1+ | GPL-2 | GPL-2+ | GPL-3+ | GPL-3+ with Autoconf exception | ISC | LGPL-2.1 | MIT-Open-Group | NTP~Lucent | NTP~WSU | X11 | ZLIB | none | public-domain
+browser,viewer	libgssapi-krb5-2	1.21.3-5+deb13u2	krb5	1.21.3-5+deb13u2	See copyright
+browser	libgtk-3-0t64	3.24.49-3	gtk+3.0	3.24.49-3	Apache-2.0 | CC-BY-SA-4.0 | Expat | GPL-3+ | LGPL-2+ | LGPL-2+ and LGPL-2.1+ and Expat | LGPL-2+ and ZPL-2.1 | LGPL-2+ or SWL | LGPL-2.1+ | SWL | X11R5-permissive | ZPL-2.1 | check-gdk-cairo-permissive | other | unencumbered
+browser	libgtk-3-common	3.24.49-3	gtk+3.0	3.24.49-3	Apache-2.0 | CC-BY-SA-4.0 | Expat | GPL-3+ | LGPL-2+ | LGPL-2+ and LGPL-2.1+ and Expat | LGPL-2+ and ZPL-2.1 | LGPL-2+ or SWL | LGPL-2.1+ | SWL | X11R5-permissive | ZPL-2.1 | check-gdk-cairo-permissive | other | unencumbered
+browser	libharfbuzz-subset0	10.2.0-1+deb13u1	harfbuzz	10.2.0-1+deb13u1	Apache-2.0 | CC0-1.0 | Expat | FSFAP | FSFUL | FSFULLR | GPL-2+ with AutoConf exception | GPL-2+ with Font exception | GPL-2+ with LibTool exception | GPL-3+ | GPL-3+ with AutoConf exception | ISC | LGPL-2.1+ | MIT | Monotype | OFL-1.1 | UFL-1.0 | Unicode
+browser	libharfbuzz0b	10.2.0-1+deb13u1	harfbuzz	10.2.0-1+deb13u1	Apache-2.0 | CC0-1.0 | Expat | FSFAP | FSFUL | FSFULLR | GPL-2+ with AutoConf exception | GPL-2+ with Font exception | GPL-2+ with LibTool exception | GPL-3+ | GPL-3+ with AutoConf exception | ISC | LGPL-2.1+ | MIT | Monotype | OFL-1.1 | UFL-1.0 | Unicode
+browser	libheif-plugin-dav1d	1.23.7-2~deb13u1	libheif	1.23.7-2~deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-Clause-UC | BSL-1.0 | Expat | GPL-3+ | LGPL-3+ | LGPL-3+ and BSD-2-clause
+browser	libheif-plugin-libde265	1.23.7-2~deb13u1	libheif	1.23.7-2~deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-Clause-UC | BSL-1.0 | Expat | GPL-3+ | LGPL-3+ | LGPL-3+ and BSD-2-clause
+browser	libheif1	1.23.7-2~deb13u1	libheif	1.23.7-2~deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-Clause-UC | BSL-1.0 | Expat | GPL-3+ | LGPL-3+ | LGPL-3+ and BSD-2-clause
+browser,viewer	libhogweed6t64	3.10.1-1	nettle	3.10.1-1	Expat | GAP | GPL-2 | GPL-2+ | GPL-3+ with Autoconf exception | LGPL-2+ | LGPL-3+ | LGPL-3+ or GPL-2+ | public-domain
+browser	libhwy1t64	1.2.0-2+b2	highway	1.2.0-2	Apache-2.0
+browser	libice6	2:1.1.1-1	libice	2:1.1.1-1	See copyright
+viewer	libicu76	76.1-4	icu	76.1-4	GPL-3 | MIT
+browser	libid3tag0	0.16.3-1	libid3tag	0.16.3-1	GPL-2+
+browser	libidn12	1.43-1	libidn	1.43-1	Expat | FSFAP | FSFAP-no-warranty | GFDL-NIV-1.3+ | GPL-2+ | GPL-2+-Autoconf | GPL-2+-Autoconf-Archive | GPL-3+ | LGPL-3+ | LGPL-3+ or GPL-2+
+browser	libidn2-0	2.3.8-2	libidn2	2.3.8-2	Expat | GPL-2+ | GPL-3+ | LGPL-3+ | LGPL-3+ or GPL-2+ | Unicode
+browser	libijs-0.35	0.35-15.2	ijs	0.35-15.2	Expat | Expat~X | Expat~X with X exception | GAP | GAP~Makefile.in | GAP~configure | GPL-2+ | GPL-2+ with Autoconf exception
+browser	libimlib2t64	1.12.4-2	imlib2	1.12.4-2	imlib2-license
+browser	libjbig0	2.1-6.1+b2	jbigkit	2.1-6.1	GPL-2+
+browser	libjbig2dec0	0.20-1+deb13u1	jbig2dec	0.20-1+deb13u1	AGPL-3+ | BSD-2-clause | GPL-3+ | LGPL-2.1+ | pubic-domain | public-domain
+browser	libjpeg62-turbo	1:2.1.5-4	libjpeg-turbo	1:2.1.5-4	BSD-3-clause | BSD-BY-LC-NE | Expat | NTP | Zlib | zlib
+browser	libjxl0.11	0.11.2-0.1~deb13u3	jpeg-xl	0.11.2-0.1~deb13u3	BSD-3-clause-Google | ISC-License
+browser,viewer	libk5crypto3	1.21.3-5+deb13u2	krb5	1.21.3-5+deb13u2	See copyright
+browser,viewer	libkeyutils1	1.6.3-6	keyutils	1.6.3-6	GPL-2+ | LGPL-2+
+browser,viewer	libkrb5-3	1.21.3-5+deb13u2	krb5	1.21.3-5+deb13u2	See copyright
+browser,viewer	libkrb5support0	1.21.3-5+deb13u2	krb5	1.21.3-5+deb13u2	See copyright
+viewer	liblapack3	3.12.1-6	lapack	3.12.1-6	BSD-3-clause | BSD-3-clause-intel
+browser,viewer	liblastlog2-2	2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+browser	liblcms2-2	2.16-2+deb13u2	lcms2	2.16-2+deb13u2	GPL-2+ | GPL-3 | IJG | MIT
+browser	liblerc4	4.0.0+ds-5	lerc	4.0.0+ds-5	Apache-2.0
+browser	libllvm19	1:19.1.7-3+b1	llvm-toolchain-19	1:19.1.7-3	APACHE-2-LLVM-EXCEPTIONS | BSD-3-Clause | BSD-3-clause | MIT | Python | solar-public-domain
+browser,viewer	liblz4-1	1.10.0-4	lz4	1.10.0-4	BSD-2-clause | BSD-2-clause or GPL-2+ | GPL-2+
+browser,viewer	liblzma5	5.8.1-1+deb13u2	xz-utils	5.8.1-1+deb13u2	0BSD | FSFUL | FSFULLR | GPL-2+ | GPL-3.0-or-later-WITH-Autoconf-exception-macro | LGPL-2.1+ | PD | PD-debian | noderivs | none | permissive-nowarranty
+browser,viewer	libmd0	1.1.0-2+b1	libmd	1.1.0-2	BSD-2-clause | BSD-2-clause-NetBSD | BSD-3-clause | BSD-3-clause-Aaron-D-Gifford | Beerware | ISC | public-domain-md4 | public-domain-md5 | public-domain-sha1
+browser	libminizip1t64	1:1.3.dfsg+really1.3.1-1+deb13u1	zlib	1:1.3.dfsg+really1.3.1-1+deb13u1	Zlib
+viewer	libmnl0	1.0.5-3	libmnl	1.0.5-3	GPL-2+ | LGPL-2.1
+browser,viewer	libmount1	2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+browser	libmp3lame0	3.100-6+b3	lame	3.100-6	BSD-3-clause | GPL-1+ | LGPL-2+ | LGPL-2.1+ | zlib/libpng
+browser	libmpg123-0t64	1.32.10-1+deb13u1	mpg123	1.32.10-1+deb13u1	LGPL-2.1
+browser,viewer	libncursesw6	6.5+20250216-2	ncurses	6.5+20250216-2	BSD-3-clause | MIT/X11 | X11
+browser,viewer	libnettle8t64	3.10.1-1	nettle	3.10.1-1	Expat | GAP | GPL-2 | GPL-2+ | GPL-3+ with Autoconf exception | LGPL-2+ | LGPL-3+ | LGPL-3+ or GPL-2+ | public-domain
+viewer	libnghttp2-14	1.64.0-1.1+deb13u2	nghttp2	1.64.0-1.1+deb13u2	BSD-2-clause | Expat | GPL-3+ with autoconf exception | MIT | all-permissive
+viewer	libnode115	20.19.2+dfsg-1+deb13u3	nodejs	20.19.2+dfsg-1+deb13u3	Apache-2.0 | BSD-2-clause | BSD-2-clause~holders | BSD-2-clause~holders and Expat | BSD-3-clause~Google | BSD-3-clause~Intel | BSD-3-clause~Intel or GPL-2 | BSD-3-clause~Sun | BSD-3-clause~contributors | BSD-3-clause~contributors or W3C-Test-Suite | BSD-3-clause~holders | BSD-3-clause~holders or GPL-2 | BSD-3-clause~intel or GPL-2 | BSD-4-clause~author | CC0 | CC0 or BSD-2-clause~holders | Expat | Expat or Apache-2.0 | GPL-2 | GPL3+ with autoconf exception | ISC | ISC-no-disclaim | LGPL-2.1+ | MIT/X11 | MPL-2.0 | Python | W3C-Test-Suite | curl | unlicense
+browser	libnspr4	2:4.36-1	nspr	2:4.36-1	MPL-2.0
+browser	libnss3	2:3.110-1+deb13u5	nss	2:3.110-1+deb13u5	BSD-3 | MPL-2.0 | Zlib | public-domain
+browser	libobrender32v5	3.6.1-12+b2	openbox	3.6.1-12	BSD-3-clause | GPL-2+ | GPL-3+
+browser	libobt2v5	3.6.1-12+b2	openbox	3.6.1-12	BSD-3-clause | GPL-2+ | GPL-3+
+browser	libogg0	1.3.5-3+b2	libogg	1.3.5-3	BSD-3-clause | rfc3533-license | rfc5334-license
+browser	libopenh264-8	2.6.0+dfsg-2	openh264	2.6.0+dfsg-2	Apache-2.0 | BSD-2-clause | Expat | MPL-2.0
+browser	libopenjp2-7	2.5.3-2.1~deb13u2	openjpeg2	2.5.3-2.1~deb13u2	BSD-2 | BSD-3 | LIBPNG | LIBTIFF | LIBTIFF-GLARSON | LIBTIFF-PIXAR | MIT | ZLIB
+browser	libopus0	1.5.2-2	opus	1.5.2-2	BSD-2-clause | BSD-3-clause
+browser	libp11-kit0	0.25.5-3	p11-kit	0.25.5-3	Apache-2.0 | BSD-3-clause | FSFAP | FSFULLR | GPL-2+ with Autoconf-data exception | GPL-3+ with Autoconf-data exception | ISC | LGPL-2.1+ | X11 | customFSFUL | customFSFULLRWD
+browser,viewer	libpam-modules	1.7.0-5	pam	1.7.0-5	BSD-3-clause or GPL | BSD-tcp_wrappers | Beerware | GPL-2 | GPL-2+ | GPL-3 | GPL-3+ with Bison exception | LGPL-2+ | public-domain
+browser,viewer	libpam-modules-bin	1.7.0-5	pam	1.7.0-5	BSD-3-clause or GPL | BSD-tcp_wrappers | Beerware | GPL-2 | GPL-2+ | GPL-3 | GPL-3+ with Bison exception | LGPL-2+ | public-domain
+browser,viewer	libpam-runtime	1.7.0-5	pam	1.7.0-5	BSD-3-clause or GPL | BSD-tcp_wrappers | Beerware | GPL-2 | GPL-2+ | GPL-3 | GPL-3+ with Bison exception | LGPL-2+ | public-domain
+browser	libpam-systemd	257.13-1~deb13u1	systemd	257.13-1~deb13u1	CC0-1.0 | Expat | GPL-2 with Linux-syscall-note exception | GPL-2+ | LGPL-2.1+ | public-domain
+browser,viewer	libpam0g	1.7.0-5	pam	1.7.0-5	BSD-3-clause or GPL | BSD-tcp_wrappers | Beerware | GPL-2 | GPL-2+ | GPL-3 | GPL-3+ with Bison exception | LGPL-2+ | public-domain
+browser	libpango-1.0-0	1.56.3-1	pango1.0	1.56.3-1	Apache-2 | Apache-2 and Bitstream-Vera and OFL-1.1 | Bitstream-Vera | Chromium-BSD-style | Example | ICU | LGPL-2+ | LGPL-2+ and ICU | LGPL-2+ and LGPL-2.1+ | LGPL-2+ and TCL | LGPL-2.1+ | OFL-1.1 | TCL | Unicode
+browser	libpangocairo-1.0-0	1.56.3-1	pango1.0	1.56.3-1	Apache-2 | Apache-2 and Bitstream-Vera and OFL-1.1 | Bitstream-Vera | Chromium-BSD-style | Example | ICU | LGPL-2+ | LGPL-2+ and ICU | LGPL-2+ and LGPL-2.1+ | LGPL-2+ and TCL | LGPL-2.1+ | OFL-1.1 | TCL | Unicode
+browser	libpangoft2-1.0-0	1.56.3-1	pango1.0	1.56.3-1	Apache-2 | Apache-2 and Bitstream-Vera and OFL-1.1 | Bitstream-Vera | Chromium-BSD-style | Example | ICU | LGPL-2+ | LGPL-2+ and ICU | LGPL-2+ and LGPL-2.1+ | LGPL-2+ and TCL | LGPL-2.1+ | OFL-1.1 | TCL | Unicode
+browser	libpangoxft-1.0-0	1.56.3-1	pango1.0	1.56.3-1	Apache-2 | Apache-2 and Bitstream-Vera and OFL-1.1 | Bitstream-Vera | Chromium-BSD-style | Example | ICU | LGPL-2+ | LGPL-2+ and ICU | LGPL-2+ and LGPL-2.1+ | LGPL-2+ and TCL | LGPL-2.1+ | OFL-1.1 | TCL | Unicode
+browser	libpaper2	2.2.5-0.3+b2	libpaper	2.2.5-0.3	Expat | Expat or GPL-2+ | GPL-2 | GPL-3+ | X11 | public-domain
+browser	libpciaccess0	0.17-3+b3	libpciaccess	0.17-3	See copyright
+browser,viewer	libpcre2-8-0	10.46-1~deb13u3	pcre2	10.46-1~deb13u3	BSD-2-clause | BSD-3-clause | X11 | public-domain
+browser	libperl5.40	5.40.1-6+deb13u1	perl	5.40.1-6+deb13u1	Artistic | Artistic or GPL-1+ | Artistic or GPL-1+ or Artistic-dist | Artistic-2 | Artistic-dist | BSD-3-clause | BSD-3-clause-GENERIC | BSD-3-clause-with-weird-numbering | BSD-4-clause-POWERDOG | BZIP | CC0-1.0 | DONT-CHANGE-THE-GPL | Expat | Expat or GPL-1+ or Artistic | FSFAP | GPL-1+ | GPL-1+ or Artistic | GPL-1+ or Artistic or Artistic-dist | GPL-1+ or Artistic, and BSD-3-clause-GENERIC | GPL-1+ or Artistic, and BSD-4-clause-POWERDOG | GPL-1+ or Artistic, and Expat | GPL-1+ or Artistic, and Unicode | GPL-2+ | GPL-2+ or Artistic | GPL-3+-WITH-BISON-EXCEPTION | LGPL-2.1 | REGCOMP | REGCOMP, and GPL-1+ or Artistic | SDBM-PUBLIC-DOMAIN | TEXT-TABS | Unicode | ZLIB
+browser	libpixman-1-0	0.44.0-3	pixman	0.44.0-3	See copyright
+browser	libpng16-16t64	1.6.48-1+deb13u6	libpng1.6	1.6.48-1+deb13u6	Apache-2.0 | BSD-3-clause | BSD-like-with-advertising-clause | GPL-2+ | GPL-2+ or BSD-like-with-advertising-clause | expat | libpng | libpng OR Apache-2.0 OR BSD-3-clause
+browser	libproc2-0	2:4.0.4-9	procps	2:4.0.4-9	GPL-2.0+ | LGPL-2.0+ | LGPL-2.1+
+browser	libpulse0	17.0+dfsg1-2+b1	pulseaudio	17.0+dfsg1-2	GPL-2+ | LGPL-2+ | LGPL-2.1+ | other
+browser,viewer	libpython3-stdlib	3.13.5-1	python3-defaults	3.13.5-1	See copyright
+browser,viewer	libpython3.13-minimal	3.13.5-2+deb13u5	python3.13	3.13.5-2+deb13u5	* Permission to use this software in any way is granted without | By obtaining, using, and/or copying this software and/or its | The following text includes the Python license and licenses and | This software is provided as-is, without express or implied
+browser,viewer	libpython3.13-stdlib	3.13.5-2+deb13u5	python3.13	3.13.5-2+deb13u5	* Permission to use this software in any way is granted without | By obtaining, using, and/or copying this software and/or its | The following text includes the Python license and licenses and | This software is provided as-is, without express or implied
+browser,viewer	libreadline8t64	8.2-6	readline	8.2-6	GFDL-NIV-1.3+ | GPL-2+ | GPL-3 | GPL-3+ | ISC-no-attribution
+browser	librsvg2-2	2.60.0+dfsg-1+deb13u1	librsvg	2.60.0+dfsg-1+deb13u1	0BSD | Apache-2.0 | BSD-2-clause | BSD-3-clause | Boost-1.0 | CC-zero-waive-1.0-us | Expat | FSFAP | LGPL-2+ | MPL-2.0 | OFL-1.1 | Sun-permissive | Unlicense | zlib
+browser,viewer	libseccomp2	2.6.0-2	libseccomp	2.6.0-2	LGPL-2.1
+browser,viewer	libselinux1	3.8.1-1	libselinux	3.8.1-1	GPL-2 | public-domain
+browser,viewer	libsemanage-common	3.8.1-1	libsemanage	3.8.1-1	GPL-2 | LGPL-2.1+
+browser,viewer	libsemanage2	3.8.1-1	libsemanage	3.8.1-1	GPL-2 | LGPL-2.1+
+browser	libsensors-config	1:3.6.2-2	lm-sensors	1:3.6.2-2	GPL-2 | GPL-2+ | LGPL-2.1+ | Linux-man-pages-copyleft
+browser	libsensors5	1:3.6.2-2	lm-sensors	1:3.6.2-2	GPL-2 | GPL-2+ | LGPL-2.1+ | Linux-man-pages-copyleft
+browser,viewer	libsepol2	3.8.1-1	libsepol	3.8.1-1	GPL-2 | GPL-2+ | LGPL-2.1+ | Zlib
+browser	libsharpyuv0	1.5.0-0.1	libwebp	1.5.0-0.1	Apache-2.0 | BSD-3-Clause
+browser	libsm6	2:1.2.6-1	libsm	2:1.2.6-1	See copyright
+browser,viewer	libsmartcols1	2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+browser	libsndfile1	1.2.2-2+deb13u1	libsndfile	1.2.2-2+deb13u1	Apache-2.0 | BSD-2-clause | BSD-3-clause | BSD-3-clause and LGPL-2.1+ | FSFAP | GPL-2+ | GPL-3+ | LGPL-2+ | LGPL-2.1+ | NTP | gsm | sun
+browser	libspectre1	0.2.12-1+b2	libspectre	0.2.12-1	GPL-2+
+browser,viewer	libsqlite3-0	3.46.1-7+deb13u2	sqlite3	3.46.1-7+deb13u2	GPL-2+ | public-domain
+browser,viewer	libssl3t64	3.5.10-1~deb13u1	openssl	3.5.10-1~deb13u1	Apache-2.0 | Artistic | Artistic or GPL-1+ | GPL-1+
+browser	libstartup-notification0	0.12-8	startup-notification	0.12-8	part MIT, part LGPL, see below.
+browser,viewer	libstdc++6	14.2.0-19	gcc-14	14.2.0-19	See copyright
+browser	libsystemd-shared	257.13-1~deb13u1	systemd	257.13-1~deb13u1	CC0-1.0 | Expat | GPL-2 with Linux-syscall-note exception | GPL-2+ | LGPL-2.1+ | public-domain
+browser,viewer	libsystemd0	257.13-1~deb13u1	systemd	257.13-1~deb13u1	CC0-1.0 | Expat | GPL-2 with Linux-syscall-note exception | GPL-2+ | LGPL-2.1+ | public-domain
+browser	libtasn1-6	4.20.0-2+deb13u1	libtasn1-6	4.20.0-2+deb13u1	See copyright
+browser	libthai-data	0.1.29-2	libthai	0.1.29-2	GPL-2+ | LGPL-2.1+
+browser	libthai0	0.1.29-2+b1	libthai	0.1.29-2	GPL-2+ | LGPL-2.1+
+browser	libtiff6	4.7.0-3+deb13u3	tiff	4.7.0-3+deb13u3	Hylafax
+browser,viewer	libtinfo6	6.5+20250216-2	ncurses	6.5+20250216-2	BSD-3-clause | MIT/X11 | X11
+viewer	libtirpc-common	1.3.6+ds-1	libtirpc	1.3.6+ds-1	BSD-2-Clause | BSD-3-Clause | BSD-4-Clause | GPL-2 | LGPL-2.1+ | PERMISSIVE | __AUTO_PERMISSIVE__
+viewer	libtirpc3t64	1.3.6+ds-1	libtirpc	1.3.6+ds-1	BSD-2-Clause | BSD-3-Clause | BSD-4-Clause | GPL-2 | LGPL-2.1+ | PERMISSIVE | __AUTO_PERMISSIVE__
+browser,viewer	libudev1	257.13-1~deb13u1	systemd	257.13-1~deb13u1	CC0-1.0 | Expat | GPL-2 with Linux-syscall-note exception | GPL-2+ | LGPL-2.1+ | public-domain
+browser	libunistring5	1.3-2	libunistring	1.3-2	BSD-3-clause or LGPL-2.1+ | BSD-3-clause or LGPL-3+ | FreeSoftware | GFDL-1.2+ or GPL-3+ or LGPL-3 | GFDL-1.3+ | GPL-2+ | GPL-2+ with distribution exception | GPL-2+ with distribution exception, Expat and GPL-2+ | GPL-3+ | ISC or LGPL-2.1+ | LGPL-2+ | LGPL-2+ or LGPL-3+ | LGPL-2.1+ | LGPL-3 | LGPL-3+ | Unicode-DFS-2016 | X11 | bsd-3-clause | gfdl-1.2+ | gfdl-1.3+ | isc | public-domain | unicode-dfs-2016
+browser	libunwind8	1.8.1-0.1	libunwind	1.8.1-0.1	Expat | GPL-2+
+browser,viewer	libuuid1	2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+viewer	libuv1t64	1.50.0-2	libuv1	1.50.0-2	Apache-2.0 | BSD-2-clause | CC-BY-4.0 | Expat | GPL3+ with autoconf exception | ISC
+browser	libvorbis0a	1.3.7-3	libvorbis	1.3.7-3	BSD-3-Clause | RFC-special
+browser	libvorbisenc2	1.3.7-3	libvorbis	1.3.7-3	BSD-3-Clause | RFC-special
+browser	libvulkan1	1.4.309.0-1	vulkan-loader	1.4.309.0-1	Apache-2.0 | MIT | MIT or Apache-2.0
+browser	libwayland-client0	1.23.1-3	wayland	1.23.1-3	X11
+browser	libwayland-cursor0	1.23.1-3	wayland	1.23.1-3	X11
+browser	libwayland-egl1	1.23.1-3	wayland	1.23.1-3	X11
+browser	libwayland-server0	1.23.1-3	wayland	1.23.1-3	X11
+browser	libwebp7	1.5.0-0.1	libwebp	1.5.0-0.1	Apache-2.0 | BSD-3-Clause
+browser	libwebpdemux2	1.5.0-0.1	libwebp	1.5.0-0.1	Apache-2.0 | BSD-3-Clause
+browser	libx11-6	2:1.8.12-1	libx11	2:1.8.12-1	See copyright
+browser	libx11-data	2:1.8.12-1	libx11	2:1.8.12-1	See copyright
+browser	libx11-xcb1	2:1.8.12-1	libx11	2:1.8.12-1	See copyright
+browser	libxau6	1:1.0.11-1	libxau	1:1.0.11-1	See copyright
+browser	libxaw7	2:1.0.16-1	libxaw	2:1.0.16-1	See copyright
+browser	libxcb-dri3-0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-glx0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-present0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-randr0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-render0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-shape0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-shm0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-sync1	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb-util1	0.4.1-1	xcb-util	0.4.1-1	GPL-2+ | MIT
+browser	libxcb-xfixes0	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcb1	1.17.0-2+b1	libxcb	1.17.0-2	See copyright
+browser	libxcomposite1	1:0.4.6-1	libxcomposite	1:0.4.6-1	See copyright
+browser	libxcursor1	1:1.2.3-1	libxcursor	1:1.2.3-1	See copyright
+browser	libxcvt0	0.1.3-1	libxcvt	0.1.3-1	MIT | NTP
+browser	libxdamage1	1:1.1.6-1+b2	libxdamage	1:1.1.6-1	See copyright
+browser	libxdmcp6	1:1.1.5-1	libxdmcp	1:1.1.5-1	See copyright
+browser	libxext6	2:1.3.4-1+b3	libxext	2:1.3.4-1	See copyright
+browser	libxfixes3	1:6.0.0-2+b4	libxfixes	1:6.0.0-2	See copyright
+browser	libxfont2	1:2.0.6-1+deb13u1	libxfont	1:2.0.6-1+deb13u1	See copyright
+browser	libxft2	2.3.6-1+b4	xft	2.3.6-1	See copyright
+browser	libxi6	2:1.8.2-1	libxi	2:1.8.2-1	See copyright
+browser	libxinerama1	2:1.1.4-3+b4	libxinerama	2:1.1.4-3	See copyright
+browser	libxkbcommon0	1.7.0-2	libxkbcommon	1.7.0-2	See copyright
+browser	libxkbfile1	1:1.1.0-1+b4	libxkbfile	1:1.1.0-1	See copyright
+browser	libxml2	2.12.7+dfsg+really2.9.14-2.1+deb13u3	libxml2	2.12.7+dfsg+really2.9.14-2.1+deb13u3	ISC | MIT-1
+browser	libxmu6	2:1.1.3-3+b4	libxmu	2:1.1.3-3	See copyright
+browser	libxmuu1	2:1.1.3-3+b4	libxmu	2:1.1.3-3	See copyright
+browser	libxnvctrl0	535.171.04-1+b2	libxnvctrl	535.171.04-1	Expat | Expat-Precision | Expat-RedHat | GPL-2 | other-MetroLink | other-MetroLink and other-XFree | other-XFree
+browser	libxpm4	1:3.5.17-1+deb13u1	libxpm	1:3.5.17-1+deb13u1	See copyright
+browser	libxrandr2	2:1.5.4-1+b3	libxrandr	2:1.5.4-1	See copyright
+browser	libxrender1	1:0.9.12-1	libxrender	1:0.9.12-1	See copyright
+browser	libxshmfence1	1.3.3-1	libxshmfence	1.3.3-1	See copyright
+browser	libxt6t64	1:1.2.1-1.2+b2	libxt	1:1.2.1-1.2	See copyright
+viewer	libxtables12	1.8.11-2	iptables	1.8.11-2	Artistic | GPL-2 | GPL-2+ | custom
+browser	libxtst6	2:1.2.5-1	libxtst	2:1.2.5-1	See copyright
+browser	libxv1	2:1.0.11-1.1+b3	libxv	2:1.0.11-1.1	All Rights Reserved
+browser	libxxf86dga1	2:1.1.5-1+b3	libxxf86dga	2:1.1.5-1	See copyright
+browser	libxxf86vm1	1:1.1.4-1+b4	libxxf86vm	1:1.1.4-1	See copyright
+browser,viewer	libxxhash0	0.8.3-2	xxhash	0.8.3-2	BSD-2-clause | BSD-2-clause or GPL-2+ | GPL-2+
+browser	libz3-4	4.13.3-1	z3	4.13.3-1	Expat | GPL-2+
+browser,viewer	libzstd1	1.5.7+dfsg-1+deb13u1	libzstd	1.5.7+dfsg-1+deb13u1	BSD-3-clause | BSD-3-clause or GPL-2 | Expat | GPL-2 | zlib
+browser,viewer	login	1:4.16.0-2+really2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+browser,viewer	login.defs	1:4.17.5-0+deb13u1	shadow	1:4.17.5-0+deb13u1	BSD-3-clause | GPL-1 | GPL-2+
+browser,viewer	mawk	1.3.4.20250131-1	mawk	1.3.4.20250131-1	CC-BY-3.0 | GPL-2.0-only | X11
+browser,viewer	media-types	13.0.0	media-types	13.0.0	ad-hoc
+browser	mesa-libgallium	25.0.7-2+deb13u1	mesa	25.0.7-2+deb13u1	Apache-2.0 | BSD-2-clause | BSD-3-google | BSL | GPL | GPL-1+ | GPL-2 | GPL-2 or MIT | Khronos | MIT | MLAA | SGI
+browser,viewer	mount	2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+browser,viewer	ncurses-base	6.5+20250216-2	ncurses	6.5+20250216-2	BSD-3-clause | MIT/X11 | X11
+browser,viewer	ncurses-bin	6.5+20250216-2	ncurses	6.5+20250216-2	BSD-3-clause | MIT/X11 | X11
+viewer	net-tools	2.10-1.3	net-tools	2.10-1.3	GPL-2+
+browser,viewer	netbase	6.5	netbase	6.5	GPL-2
+viewer	nginx	1.26.3-3+deb13u12	nginx	1.26.3-3+deb13u12	BSD-2-clause | Expat | GPL-2+ | public-domain
+viewer	nginx-common	1.26.3-3+deb13u12	nginx	1.26.3-3+deb13u12	BSD-2-clause | Expat | GPL-2+ | public-domain
+viewer	node-acorn	8.8.1+ds+~cs25.17.7-2	acorn	8.8.1+ds+~cs25.17.7-2	Apache-2.0 | BSD-2-clause | Expat
+viewer	node-balanced-match	2.0.0-1	node-balanced-match	2.0.0-1	Expat
+viewer	node-brace-expansion	2.0.1+~1.1.0-2	node-brace-expansion	2.0.1+~1.1.0-2	Expat
+viewer	node-cjs-module-lexer	1.2.3+dfsg-1	node-cjs-module-lexer	1.2.3+dfsg-1	Expat
+viewer	node-corepack	0.24.0-5	node-corepack	0.24.0-5	Expat
+viewer	node-minimatch	9.0.3-6	node-minimatch	9.0.3-6	Expat | ISC
+viewer	node-undici	7.3.0+dfsg1+~cs24.12.11-1	node-undici	7.3.0+dfsg1+~cs24.12.11-1	BSD-3-Clause | BSD-3-Clause-DB | BSD-3-Clause-DB or GPL-2 | CC0-1.0 | Expat | Expat-Jsbn | GPL-2
+viewer	node-xtend	4.0.2-3	node-xtend	4.0.2-3	Expat
+viewer	nodejs	20.19.2+dfsg-1+deb13u3	nodejs	20.19.2+dfsg-1+deb13u3	Apache-2.0 | BSD-2-clause | BSD-2-clause~holders | BSD-2-clause~holders and Expat | BSD-3-clause~Google | BSD-3-clause~Intel | BSD-3-clause~Intel or GPL-2 | BSD-3-clause~Sun | BSD-3-clause~contributors | BSD-3-clause~contributors or W3C-Test-Suite | BSD-3-clause~holders | BSD-3-clause~holders or GPL-2 | BSD-3-clause~intel or GPL-2 | BSD-4-clause~author | CC0 | CC0 or BSD-2-clause~holders | Expat | Expat or Apache-2.0 | GPL-2 | GPL3+ with autoconf exception | ISC | ISC-no-disclaim | LGPL-2.1+ | MIT/X11 | MPL-2.0 | Python | W3C-Test-Suite | curl | unlicense
+viewer	novnc	1:1.6.0-2	novnc	1:1.6.0-2	BSD-2-clause | CC-BY-SA-3.0 | Expat | MPL-2.0 | OFL-1.1 | Zlib
+browser	openbox	3.6.1-12+b2	openbox	3.6.1-12	BSD-3-clause | GPL-2+ | GPL-3+
+browser,viewer	openssl	3.5.10-1~deb13u1	openssl	3.5.10-1~deb13u1	Apache-2.0 | Artistic | Artistic or GPL-1+ | GPL-1+
+browser,viewer	openssl-provider-legacy	3.5.10-1~deb13u1	openssl	3.5.10-1~deb13u1	Apache-2.0 | Artistic | Artistic or GPL-1+ | GPL-1+
+browser,viewer	passwd	1:4.17.5-0+deb13u1	shadow	1:4.17.5-0+deb13u1	BSD-3-clause | GPL-1 | GPL-2+
+browser	perl	5.40.1-6+deb13u1	perl	5.40.1-6+deb13u1	Artistic | Artistic or GPL-1+ | Artistic or GPL-1+ or Artistic-dist | Artistic-2 | Artistic-dist | BSD-3-clause | BSD-3-clause-GENERIC | BSD-3-clause-with-weird-numbering | BSD-4-clause-POWERDOG | BZIP | CC0-1.0 | DONT-CHANGE-THE-GPL | Expat | Expat or GPL-1+ or Artistic | FSFAP | GPL-1+ | GPL-1+ or Artistic | GPL-1+ or Artistic or Artistic-dist | GPL-1+ or Artistic, and BSD-3-clause-GENERIC | GPL-1+ or Artistic, and BSD-4-clause-POWERDOG | GPL-1+ or Artistic, and Expat | GPL-1+ or Artistic, and Unicode | GPL-2+ | GPL-2+ or Artistic | GPL-3+-WITH-BISON-EXCEPTION | LGPL-2.1 | REGCOMP | REGCOMP, and GPL-1+ or Artistic | SDBM-PUBLIC-DOMAIN | TEXT-TABS | Unicode | ZLIB
+browser,viewer	perl-base	5.40.1-6+deb13u1	perl	5.40.1-6+deb13u1	Artistic | Artistic or GPL-1+ | Artistic or GPL-1+ or Artistic-dist | Artistic-2 | Artistic-dist | BSD-3-clause | BSD-3-clause-GENERIC | BSD-3-clause-with-weird-numbering | BSD-4-clause-POWERDOG | BZIP | CC0-1.0 | DONT-CHANGE-THE-GPL | Expat | Expat or GPL-1+ or Artistic | FSFAP | GPL-1+ | GPL-1+ or Artistic | GPL-1+ or Artistic or Artistic-dist | GPL-1+ or Artistic, and BSD-3-clause-GENERIC | GPL-1+ or Artistic, and BSD-4-clause-POWERDOG | GPL-1+ or Artistic, and Expat | GPL-1+ or Artistic, and Unicode | GPL-2+ | GPL-2+ or Artistic | GPL-3+-WITH-BISON-EXCEPTION | LGPL-2.1 | REGCOMP | REGCOMP, and GPL-1+ or Artistic | SDBM-PUBLIC-DOMAIN | TEXT-TABS | Unicode | ZLIB
+browser	perl-modules-5.40	5.40.1-6+deb13u1	perl	5.40.1-6+deb13u1	Artistic | Artistic or GPL-1+ | Artistic or GPL-1+ or Artistic-dist | Artistic-2 | Artistic-dist | BSD-3-clause | BSD-3-clause-GENERIC | BSD-3-clause-with-weird-numbering | BSD-4-clause-POWERDOG | BZIP | CC0-1.0 | DONT-CHANGE-THE-GPL | Expat | Expat or GPL-1+ or Artistic | FSFAP | GPL-1+ | GPL-1+ or Artistic | GPL-1+ or Artistic or Artistic-dist | GPL-1+ or Artistic, and BSD-3-clause-GENERIC | GPL-1+ or Artistic, and BSD-4-clause-POWERDOG | GPL-1+ or Artistic, and Expat | GPL-1+ or Artistic, and Unicode | GPL-2+ | GPL-2+ or Artistic | GPL-3+-WITH-BISON-EXCEPTION | LGPL-2.1 | REGCOMP | REGCOMP, and GPL-1+ or Artistic | SDBM-PUBLIC-DOMAIN | TEXT-TABS | Unicode | ZLIB
+browser	poppler-data	0.4.12-1	poppler-data	0.4.12-1	AGPL-3+ | BSD-3-cluase | GPL-2 | MIT
+browser	procps	2:4.0.4-9	procps	2:4.0.4-9	GPL-2.0+ | LGPL-2.0+ | LGPL-2.1+
+browser,viewer	python3	3.13.5-1	python3-defaults	3.13.5-1	See copyright
+viewer	python3-bcrypt	4.2.0-2.1+b1	python-bcrypt	4.2.0-2.1	Apache-2.0 | GPL-3+
+viewer	python3-certifi	2025.1.31+ds-1	python-certifi	2025.1.31+ds-1	GPL-2 | MPL-2
+viewer	python3-cffi-backend	1.17.1-3	python-cffi	1.17.1-3	Expat
+viewer	python3-chardet	5.2.0+dfsg-2	chardet	5.2.0+dfsg-2	LGPL-2.1+ | non-given-in-english
+viewer	python3-charset-normalizer	3.4.2-1	python-charset-normalizer	3.4.2-1	CC-BY-SA-3.0 | CC-BY-SA-3.0 or PUBLIC-DOMAIN | Expat | PUBLIC-DOMAIN
+viewer	python3-cryptography	43.0.0-3+deb13u1	python-cryptography	43.0.0-3+deb13u1	Apache | Expat
+viewer	python3-deprecated	1.2.18-1	python-deprecated	1.2.18-1	Expat | GPL-3+
+viewer	python3-idna	3.10-1+deb13u1	python-idna	3.10-1+deb13u1	BSD-3-clause | BSD-3-clause and PSF-2 | BSD-3-clause and PSF-2 and Unicode | PSF-2 | Unicode
+viewer	python3-jwcrypto	1.5.6-1.1~deb13u1	python-jwcrypto	1.5.6-1.1~deb13u1	LGPL-3+
+browser,viewer	python3-minimal	3.13.5-1	python3-defaults	3.13.5-1	See copyright
+viewer	python3-numpy	1:2.2.4+ds-1	numpy	1:2.2.4+ds-1	Apache-2 | Apache-2 or BSD-3-Clause | BSD-3-Clause | BSD-3-clause or Expat | CC0 | Expat | FSFAP | ZLib | Zlib
+viewer	python3-numpy-dev	1:2.2.4+ds-1	numpy	1:2.2.4+ds-1	Apache-2 | Apache-2 or BSD-3-Clause | BSD-3-Clause | BSD-3-clause or Expat | CC0 | Expat | FSFAP | ZLib | Zlib
+viewer	python3-redis	6.1.0-2	python-redis	6.1.0-2	Expat
+viewer	python3-requests	2.32.3+dfsg-5+deb13u1	requests	2.32.3+dfsg-5+deb13u1	Apache | other
+viewer	python3-typing-extensions	4.13.2-1	python-typing-extensions	4.13.2-1	PSF
+viewer	python3-urllib3	2.3.0-3+deb13u2	python-urllib3	2.3.0-3+deb13u2	Expat
+viewer	python3-websockify	0.12.0+dfsg1-4+b1	websockify	0.12.0+dfsg1-4	BSD-2-clauses | GPL-2+ | LGPL-2 | LGPL-3 | MPL-2.0
+viewer	python3-wrapt	1.15.0-4+b1	python-wrapt	1.15.0-4	BSD-2-clause | PSF-License
+browser,viewer	python3.13	3.13.5-2+deb13u5	python3.13	3.13.5-2+deb13u5	* Permission to use this software in any way is granted without | By obtaining, using, and/or copying this software and/or its | The following text includes the Python license and licenses and | This software is provided as-is, without express or implied
+browser,viewer	python3.13-minimal	3.13.5-2+deb13u5	python3.13	3.13.5-2+deb13u5	* Permission to use this software in any way is granted without | By obtaining, using, and/or copying this software and/or its | The following text includes the Python license and licenses and | This software is provided as-is, without express or implied
+browser,viewer	readline-common	8.2-6	readline	8.2-6	GFDL-NIV-1.3+ | GPL-2+ | GPL-3 | GPL-3+ | ISC-no-attribution
+browser,viewer	sed	4.9-2+deb13u1	sed	4.9-2+deb13u1	BSD-4-clause-UC | BSL-1 | GFDL-NIV-1.3+ | GPL-3+ | GPL-3+ and ISC | ISC | X11 | pcre
+browser	shared-mime-info	2.4-5+b2	shared-mime-info	2.4-5	See copyright
+browser,viewer	sqv	1.3.0-3+b2	rust-sequoia-sqv	1.3.0-3	LGPL-2.0-or-later
+browser	systemd	257.13-1~deb13u1	systemd	257.13-1~deb13u1	CC0-1.0 | Expat | GPL-2 with Linux-syscall-note exception | GPL-2+ | LGPL-2.1+ | public-domain
+browser	systemd-sysv	257.13-1~deb13u1	systemd	257.13-1~deb13u1	CC0-1.0 | Expat | GPL-2 with Linux-syscall-note exception | GPL-2+ | LGPL-2.1+ | public-domain
+browser,viewer	sysvinit-utils	3.14-4	sysvinit	3.14-4	GPL-2.0 | GPL-2.0+ | GPL-3.0 | LGPL-2.1+
+browser,viewer	tar	1.35+dfsg-3.1	tar	1.35+dfsg-3.1	GPL-2+ | GPL-3+ | GPL-3+ with Bison exception | LGPL-2.1+ | LGPL-3+
+browser	tigervnc-common	1.15.0+dfsg-2.1~deb13u1	tigervnc	1.15.0+dfsg-2.1~deb13u1	BSD-3-Clause | BSD-style-descipher | GPL-2+ | GPL-3+ | LGPL-2.1+ | MIT/X11-style | fsfap | public-domain
+browser	tigervnc-standalone-server	1.15.0+dfsg-2.1~deb13u1	tigervnc	1.15.0+dfsg-2.1~deb13u1	BSD-3-Clause | BSD-style-descipher | GPL-2+ | GPL-3+ | LGPL-2.1+ | MIT/X11-style | fsfap | public-domain
+browser,viewer	tzdata	2026f-0+deb13u1	tzdata	2026f-0+deb13u1	public-domain
+browser,viewer	util-linux	2.41.5-0+deb13u1	util-linux	2.41.5-0+deb13u1	BSD-2-clause | BSD-3-clause | BSD-4-clause | BSLA | Expat | GPL-2 | GPL-2+ | GPL-3+ | ISC | LGPL | LGPL-2+ | LGPL-2.1+ | LGPL-3+ | public-domain
+viewer	websockify	0.12.0+dfsg1-4+b1	websockify	0.12.0+dfsg1-4	BSD-2-clauses | GPL-2+ | LGPL-2 | LGPL-3 | MPL-2.0
+browser	x11-common	1:7.7+24+deb13u1	xorg	1:7.7+24+deb13u1	See copyright
+browser	x11-utils	7.7+7	x11-utils	7.7+7	See copyright
+browser	x11-xkb-utils	7.7+9	x11-xkb-utils	7.7+9	See copyright
+browser	xauth	1:1.1.2-1.1	xauth	1:1.1.2-1.1	See copyright
+browser	xdg-utils	1.2.1-2	xdg-utils	1.2.1-2	Expat
+browser	xfonts-encodings	1:1.0.4-2.2	xfonts-encodings	1:1.0.4-2.2	See copyright
+browser	xfonts-utils	1:7.7+7	xfonts-utils	1:7.7+7	See copyright
+browser	xkb-data	2.42-1	xkeyboard-config	2.42-1	See copyright
+browser,viewer	zlib1g	1:1.3.dfsg+really1.3.1-1+deb13u1	zlib	1:1.3.dfsg+really1.3.1-1+deb13u1	Zlib
